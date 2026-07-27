@@ -1,0 +1,13 @@
+# Model weights (they will download automatically via code)
+*.pt
+*.onnx
+*.engine
+
+# Python virtual environment & cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# PyCharm configuration files
+.idea/
